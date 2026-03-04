@@ -1,0 +1,49 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "traktor",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/traktor" }
+      },
+      {
+        "when": "traktor_t1",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/traktor_t1" }
+      },
+      {
+        "when": "traktor_t2",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/traktor_t2" }
+      },
+      {
+        "when": "traktor_t3",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/traktor_t3" }
+      },
+      {
+        "when": "traktor_t4",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/traktor_t4" }
+      },
+      {
+        "when": "kontainer",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/kontainer" }
+      },
+      {
+        "when": "planter",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/planter" }
+      },
+      {
+        "when": "wheat_harvester",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/harvester" }
+      },
+      {
+        "when": "root_harvester",
+        "model": { "type": "minecraft:model", "model": "minecraft:item/harvester" }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/paper"
+    }
+  }
+}

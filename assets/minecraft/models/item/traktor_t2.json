@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/traktor",
+  "textures": {
+    "1": "block/light_blue_terracotta"
+  }
+}
+
